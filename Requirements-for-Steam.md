@@ -1,0 +1,20 @@
+This is here to list out the tasks that need to be done in order to try and publish CrowdCORE on Steam.
+
+# Required by Steam
+There isn't too much required by Steam apart from the $100. Still there are things we might want to look into before putting the game on Greenlight.
+* Full controller support - a good idea if we expect people to use it in big picture
+
+# Required by the Team
+These are tasks that we feel must be in place in order to be of a high enough quality to put on the store. These are feature requirements, not adding additional content.
+* New splash and branding - something that doesn't look like a virus
+* Menu loop - at minimum, allow for returning to player select
+* Confirm exit - confirm people want to leave before exiting the game
+* Opt-in multiplayer - to avoid the auto-detect feature we have now
+* New music - can't be using licensed stuff, perhaps variety for those playing
+* Refine controls - make the movement a little more tactical, the hits more meaningful
+
+# Desired by Team
+All of the rest goes in here. If we want to release this any time soon we should try and keep this short. These are the type of things we'd expect to move this from a prototype to a game worth spending a little on.
+* Additional venues - multi-level, different event types, more...
+* Crowd enhancements - removing physical fences, adding/enhancing behaviors, more...
+* Modes - something to do with those bouncing balls, crowd signs, more...
