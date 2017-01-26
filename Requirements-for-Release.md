@@ -14,7 +14,7 @@ These are tasks that we feel must be in place in order to be of a high enough qu
 * Refine controls - make the movement a little more tactical, the hits more meaningful
 
 # Desired by Team
-All of the rest goes in here. If we want to release this any time soon we should try and keep this short. These are the type of things we'd expect to move this from a prototype to a game worth spending a little on.
-* Additional venues - multi-level, different event types, more...
+All of the rest goes in here, this is the wishlist. If we want to release this any time soon we should try and keep this short. These are the type of things we'd expect to move this from a prototype to a game worth spending a little on. Chances are we wouldn't get to everything we want here, but maybe a little from each.
+* Additional venues - multi-level, different event types, [more...](https://github.com/SpencerCongdon/CrowdCORE/wiki/Additional-Venues)
 * Crowd enhancements - removing physical fences, adding/enhancing behaviors, more...
 * Modes - something to do with those bouncing balls, crowd signs, more...
