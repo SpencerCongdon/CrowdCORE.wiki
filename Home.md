@@ -1,1 +1,1 @@
-Welcome to the CrowdCORE wiki!
+Welcome to the CrowdCORE wiki! CrowdCORE is the repo of a game built for the 2017 Global Game Jam.
