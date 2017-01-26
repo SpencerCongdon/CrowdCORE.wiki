@@ -1,4 +1,4 @@
-Post your ideas here for additional venues we could add to the game.
+Post your ideas here for additional venues we could add to the game. At the very least this would require a random venue selection done before loading into the game, but a venue selection screen would be preferable.
 
 # Basic venue locations
 These are basic levels that follow the existing simple one-crowd setup we have, but will give some visual flair to the gameplay.
