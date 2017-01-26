@@ -20,3 +20,4 @@ All of the rest goes in here, this is the wishlist. If we want to release this a
 * Additional venues - multi-level, different event types, [more...](https://github.com/SpencerCongdon/CrowdCORE/wiki/Additional-Venues)
 * Crowd enhancements - removing physical fences, adding/enhancing behaviors, [more...](https://github.com/SpencerCongdon/CrowdCORE/wiki/1.2-Crowd-enhancements)
 * Game Modes - something to do with those bouncing balls, powerups, [more...](https://github.com/SpencerCongdon/CrowdCORE/wiki/Game-modes)
+* Adjust player colliders so they do not just glide around on their backs so much
